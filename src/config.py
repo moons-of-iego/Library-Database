@@ -21,3 +21,14 @@ DB_HOST = os.getenv("DB_HOST")
 DB_PORT = os.getenv("DB_PORT")
 DB_USER = os.getenv("DB_USER")
 DB_PASSWORD = os.getenv("DB_PASSWORD")
+
+
+# API keys
+OPENALEX_API_KEY = os.getenv("OPENALEX_API_KEY")
+
+
+# JSON dumps filepaths
+json_regular_boooks = CODE_ROOT / "data" / "regular_books.json"
+json_periodics = CODE_ROOT / "data" / "periodics.json"
+json_scientific_reports = CODE_ROOT / "data" / "scientific_reports.json"
+json_thesis = CODE_ROOT / "data" / "thesis.json"

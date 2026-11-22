@@ -1,0 +1,2102 @@
+[
+    {
+        "display_name": "Obesity: preventing and managing the global epidemic. Report of a WHO consultation.",
+        "publication_date": "2000-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10010",
+            "display_name": "Obesity, Physical Activity, Diet",
+            "score": 0.9940999746322632,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2739",
+                "display_name": "Public Health, Environmental and Occupational Health"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Learning Internal Representations by Error Propagation",
+        "publication_date": "1985-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10320",
+            "display_name": "Neural Networks and Applications",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The NIST definition of cloud computing",
+        "publication_date": "2011-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.9937000274658203,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1710",
+                "display_name": "Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Initial conditions and moment restrictions in dynamic panel data models",
+        "publication_date": "1995-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11911",
+            "display_name": "Spatial and Panel Data Analysis",
+            "score": 0.9994999766349792,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "ASPECTS OF THE THEORY OF SYNTAX",
+        "publication_date": "1964-10-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10034",
+            "display_name": "Syntax, Semantics, Linguistic Variation",
+            "score": 0.9955999851226807,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1203",
+                "display_name": "Language and Linguistics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/12",
+                "display_name": "Arts and Humanities"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Endogenous Technological Change",
+        "publication_date": "1989-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10393",
+            "display_name": "Economic Growth and Productivity",
+            "score": 0.9965999722480774,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "How people learn: Brain, mind, experience, and school.",
+        "publication_date": "1999-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T13106",
+            "display_name": "Neuroscience, Education and Cognitive Function",
+            "score": 0.9955999851226807,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2805",
+                "display_name": "Cognitive Neuroscience"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/28",
+                "display_name": "Neuroscience"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/1",
+                "display_name": "Life Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A Simple, Positive Semi-Definite, Heteroskedasticity and AutocorrelationConsistent Covariance Matrix",
+        "publication_date": "1986-04-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11871",
+            "display_name": "Advanced Statistical Methods and Models",
+            "score": 0.5181000232696533,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2613",
+                "display_name": "Statistics and Probability"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/26",
+                "display_name": "Mathematics"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Ad hoc On-Demand Distance Vector (AODV) Routing",
+        "publication_date": "2003-07-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10246",
+            "display_name": "Mobile Ad Hoc Networks",
+            "score": 0.9994999766349792,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A Description of the Advanced Research WRF Version 3",
+        "publication_date": "2008-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10466",
+            "display_name": "Meteorological Phenomena and Simulations",
+            "score": 0.9990000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1902",
+                "display_name": "Atmospheric Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Adaptive Subgradient Methods for Online Learning and Stochastic Optimization",
+        "publication_date": "2010-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11612",
+            "display_name": "Stochastic Gradient Optimization Techniques",
+            "score": 0.9911999702453613,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Environmental Impacts of a North American Free Trade Agreement",
+        "publication_date": "1991-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10438",
+            "display_name": "Energy, Environment, Economic Growth",
+            "score": 0.9746000170707703,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "User's guide to PHREEQC (Version 2): A computer program for speciation, batch-reaction, one-dimensional transport, and inverse geochemical calculations",
+        "publication_date": "1999-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10398",
+            "display_name": "Groundwater and Isotope Geochemistry",
+            "score": 0.8090999722480774,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1906",
+                "display_name": "Geochemistry and Petrology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Financial Dependence and Growth",
+        "publication_date": "1996-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10007",
+            "display_name": "Monetary Policy and Economic Impact",
+            "score": 0.9409000277519226,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Antibiotic resistance threats in the United States, 2019",
+        "publication_date": "2019-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10897",
+            "display_name": "Antibiotic Use and Resistance",
+            "score": 0.9291999936103821,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2725",
+                "display_name": "Infectious Diseases"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Economic Growth in a Cross Section of Countries",
+        "publication_date": "1989-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10393",
+            "display_name": "Economic Growth and Productivity",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "IPCC, 2023: Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee and J. Romero (eds.)]. IPCC, Geneva, Switzerland.",
+        "publication_date": "2023-07-25",
+        "primary_topic": {
+            "id": "https://openalex.org/T13530",
+            "display_name": "Climate Change and Environmental Impact",
+            "score": 0.8389000296592712,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Patent Statistics as Economic Indicators: A Survey",
+        "publication_date": "1990-03-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10856",
+            "display_name": "Intellectual Property and Patents",
+            "score": 0.9951000213623047,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1405",
+                "display_name": "Management of Technology and Innovation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/14",
+                "display_name": "Business, Management and Accounting"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Building a Large Annotated Corpus of English: The Penn Treebank",
+        "publication_date": "1993-04-30",
+        "primary_topic": {
+            "id": "https://openalex.org/T10181",
+            "display_name": "Natural Language Processing Techniques",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Definition of a 5-MW Reference Wind Turbine for Offshore System Development",
+        "publication_date": "2009-02-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10680",
+            "display_name": "Wind Energy Research and Development",
+            "score": 0.9961000084877014,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2105",
+                "display_name": "Renewable Energy, Sustainability and the Environment"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/21",
+                "display_name": "Energy"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Active Learning Literature Survey",
+        "publication_date": "2009-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12072",
+            "display_name": "Machine Learning and Algorithms",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Corporate Financing and Investment Decisions When Firms Have InformationThat Investors Do Not Have",
+        "publication_date": "1984-07-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10019",
+            "display_name": "Corporate Finance and Governance",
+            "score": 0.9843999743461609,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2003",
+                "display_name": "Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "2006 IPCC Guidelines for National Greenhouse Gas Inventories",
+        "publication_date": "2006-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10471",
+            "display_name": "Climate Change Policy and Economics",
+            "score": 0.2833999991416931,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "SPEA2: Improving the strength pareto evolutionary algorithm",
+        "publication_date": "2001-05-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10848",
+            "display_name": "Advanced Multi-Objective Optimization Algorithms",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1703",
+                "display_name": "Computational Theory and Mathematics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Above the Clouds: A Berkeley View of Cloud Computing",
+        "publication_date": "2009-02-10",
+        "primary_topic": {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1710",
+                "display_name": "Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "RTP: A Transport Protocol for Real-Time Applications",
+        "publication_date": "2003-07-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10138",
+            "display_name": "Network Traffic and Congestion Control",
+            "score": 0.9970999956130981,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Natural Resource Abundance and Economic Growth",
+        "publication_date": "1995-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11823",
+            "display_name": "Natural Resources and Economic Development",
+            "score": 0.9976000189781189,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Climate Change 2014 - Synthesis Report",
+        "publication_date": "2015-04-30",
+        "primary_topic": {
+            "id": "https://openalex.org/T13530",
+            "display_name": "Climate Change and Environmental Impact",
+            "score": 0.9359999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Spark: cluster computing with working sets",
+        "publication_date": "2010-06-22",
+        "primary_topic": {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.9775000214576721,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1710",
+                "display_name": "Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A Model of Growth Through Creative Destruction",
+        "publication_date": "1990-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10393",
+            "display_name": "Economic Growth and Productivity",
+            "score": 0.9765999913215637,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Soil and Water Assessment Tool Theoretical Documentation Version 2009",
+        "publication_date": "2011-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10330",
+            "display_name": "Hydrology and Watershed Management Studies",
+            "score": 0.9970999956130981,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2312",
+                "display_name": "Water Science and Technology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Study and interpretation of the chemical characteristics of natural water",
+        "publication_date": "1959-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12773",
+            "display_name": "Water Quality and Resources Studies",
+            "score": 0.6147000193595886,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2312",
+                "display_name": "Water Science and Technology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Optimized Link State Routing Protocol (OLSR)",
+        "publication_date": "2003-10-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10246",
+            "display_name": "Mobile Ad Hoc Networks",
+            "score": 0.9848999977111816,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A land use and land cover classification system for use with remote sensor data",
+        "publication_date": "1976-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T13890",
+            "display_name": "Remote Sensing and Land Use",
+            "score": 0.9878000020980835,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3305",
+                "display_name": "Geography, Planning and Development"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "FRAGSTATS: spatial pattern analysis program for quantifying landscape structure.",
+        "publication_date": "1995-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10226",
+            "display_name": "Land Use and Ecosystem Services",
+            "score": 0.3734999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Attitudes and Motivation in Second-Language Learning",
+        "publication_date": "1972-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10265",
+            "display_name": "Multilingual Education and Policy",
+            "score": 0.5009999871253967,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3310",
+                "display_name": "Linguistics and Language"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Effective Teacher Professional Development",
+        "publication_date": "2017-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10008",
+            "display_name": "Teacher Education and Leadership Studies",
+            "score": 0.9940999746322632,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3304",
+                "display_name": "Education"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Comparing Predictive Accuracy",
+        "publication_date": "1994-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11918",
+            "display_name": "Forecasting Techniques and Applications",
+            "score": 0.9990000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1803",
+                "display_name": "Management Science and Operations Research"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/18",
+                "display_name": "Decision Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Evaluation of Evidence-Based Practices in Online Learning: A Meta-Analysis and Review of Online Learning Studies",
+        "publication_date": "2009-05-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10162",
+            "display_name": "Online and Blended Learning",
+            "score": 0.9994999766349792,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3304",
+                "display_name": "Education"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Finance and Growth: Theory and Evidence",
+        "publication_date": "2004-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10007",
+            "display_name": "Monetary Policy and Economic Impact",
+            "score": 0.9136000275611877,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Instrumental Variables Regression with Weak Instruments",
+        "publication_date": "1994-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10845",
+            "display_name": "Advanced Causal Inference Techniques",
+            "score": 0.9907000064849854,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2613",
+                "display_name": "Statistics and Probability"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/26",
+                "display_name": "Mathematics"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Measurements of wind-wave growth and swell decay during the Joint North Sea Wave Project (JONSWAP)",
+        "publication_date": "1973-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11061",
+            "display_name": "Ocean Waves and Remote Sensing",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1910",
+                "display_name": "Oceanography"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Report 9: Impact of non-pharmaceutical interventions (NPIs) to reduce COVID19 mortality and healthcare demand",
+        "publication_date": "2020-03-16",
+        "primary_topic": {
+            "id": "https://openalex.org/T10410",
+            "display_name": "COVID-19 epidemiological studies",
+            "score": 0.9990000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2611",
+                "display_name": "Modeling and Simulation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/26",
+                "display_name": "Mathematics"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Development and Psychometric Properties of LIWC2015",
+        "publication_date": "2015-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12488",
+            "display_name": "Mental Health via Writing",
+            "score": 0.9398999810218811,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3207",
+                "display_name": "Social Psychology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/32",
+                "display_name": "Psychology"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Financial Accelerator in a Quantitative Business Cycle Framework",
+        "publication_date": "1998-03-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10007",
+            "display_name": "Monetary Policy and Economic Impact",
+            "score": 0.6963000297546387,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Description of input and examples for PHREEQC version 3: A computer program for speciation, batch-reaction, one-dimensional transport, and inverse geochemical calculations",
+        "publication_date": "2013-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10398",
+            "display_name": "Groundwater and Isotope Geochemistry",
+            "score": 0.5313000082969666,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1906",
+                "display_name": "Geochemistry and Petrology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Feature-Oriented Domain Analysis (FODA) Feasibility Study",
+        "publication_date": "1990-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10639",
+            "display_name": "Advanced Software Engineering Methodologies",
+            "score": 0.9994999766349792,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1712",
+                "display_name": "Software"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "GRAPH THEORY",
+        "publication_date": "1969-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10374",
+            "display_name": "Advanced Graph Theory Research",
+            "score": 0.8270999789237976,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1703",
+                "display_name": "Computational Theory and Mathematics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Resilient distributed datasets: a fault-tolerant abstraction for in-memory cluster computing",
+        "publication_date": "2012-04-25",
+        "primary_topic": {
+            "id": "https://openalex.org/T10101",
+            "display_name": "Cloud Computing and Resource Management",
+            "score": 0.9560999870300293,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1710",
+                "display_name": "Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?",
+        "publication_date": "1980-02-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10047",
+            "display_name": "Financial Markets and Investment Strategies",
+            "score": 0.9990000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2003",
+                "display_name": "Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Regulation of Entry",
+        "publication_date": "2000-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11042",
+            "display_name": "Corruption and Economic Development",
+            "score": 0.9707000255584717,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3312",
+                "display_name": "Sociology and Political Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Optimization by the Analytic Hierarchy Process",
+        "publication_date": "1979-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10050",
+            "display_name": "Multi-Criteria Decision Making",
+            "score": 0.9994999766349792,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1803",
+                "display_name": "Management Science and Operations Research"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/18",
+                "display_name": "Decision Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "World Alzheimer Report 2015 - The Global Impact of Dementia:An analysis of prevalence, incidence, cost and trends",
+        "publication_date": "2015-08-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10009",
+            "display_name": "Dementia and Cognitive Impairment Research",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2738",
+                "display_name": "Psychiatry and Mental health"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Participation: the New Tyranny?",
+        "publication_date": "2001-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T13502",
+            "display_name": "Community and Sustainable Development",
+            "score": 0.5957000255584717,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3303",
+                "display_name": "Development"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Financing Constraints and Corporate Investment",
+        "publication_date": "1987-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10019",
+            "display_name": "Corporate Finance and Governance",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2003",
+                "display_name": "Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "An Architecture for Differentiated Services",
+        "publication_date": "1998-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10138",
+            "display_name": "Network Traffic and Congestion Control",
+            "score": 0.9047999978065491,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "SIP: Session Initiation Protocol",
+        "publication_date": "2002-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10651",
+            "display_name": "IPv6, Mobility, Handover, Networks, Security",
+            "score": 0.9804999828338623,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2208",
+                "display_name": "Electrical and Electronic Engineering"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Semi-Supervised Learning Literature Survey",
+        "publication_date": "2005-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12072",
+            "display_name": "Machine Learning and Algorithms",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Tor: The Second-Generation Onion Router",
+        "publication_date": "2004-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11598",
+            "display_name": "Internet Traffic Analysis and Secure E-voting",
+            "score": 0.9980000257492065,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Derivation of New Readability Formulas (Automated Readability Index, Fog Count and Flesch Reading Ease Formula) for Navy Enlisted Personnel",
+        "publication_date": "1975-02-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T13629",
+            "display_name": "Text Readability and Simplification",
+            "score": 0.9980000257492065,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3310",
+                "display_name": "Linguistics and Language"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Efficient Tests for an Autoregressive Unit Root",
+        "publication_date": "1992-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10007",
+            "display_name": "Monetary Policy and Economic Impact",
+            "score": 0.9868000149726868,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "ADAPTIVE SWITCHING CIRCUITS",
+        "publication_date": "1960-06-30",
+        "primary_topic": {
+            "id": "https://openalex.org/T10323",
+            "display_name": "Analog and Mixed-Signal Circuit Design",
+            "score": 0.9164999723434448,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2208",
+                "display_name": "Electrical and Electronic Engineering"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A description of the fifth-generation Penn State/NCAR Mesoscale Model (MM5)",
+        "publication_date": "1994-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10466",
+            "display_name": "Meteorological Phenomena and Simulations",
+            "score": 0.9990000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1902",
+                "display_name": "Atmospheric Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Traumatic brain injury in the United States : emergency department visits, hospitalizations, and deaths, 2002-2006",
+        "publication_date": "2010-03-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10706",
+            "display_name": "Traumatic Brain Injury and Neurovascular Disturbances",
+            "score": 0.6826000213623047,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2728",
+                "display_name": "Clinical Neurology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/27",
+                "display_name": "Medicine"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/4",
+                "display_name": "Health Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A statistical test suite for random and pseudorandom number generators for cryptographic applications",
+        "publication_date": "2010-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10951",
+            "display_name": "Cryptographic Implementations and Security",
+            "score": 0.8910999894142151,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Chemkin-II: A Fortran chemical kinetics package for the analysis of gas-phase chemical kinetics",
+        "publication_date": "1989-09-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10117",
+            "display_name": "Advanced Combustion Engine Technologies",
+            "score": 0.9570000171661377,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1507",
+                "display_name": "Fluid Flow and Transfer Processes"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/15",
+                "display_name": "Chemical Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The NBER Patent Citation Data File: Lessons, Insights and Methodological Tools",
+        "publication_date": "2001-10-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10856",
+            "display_name": "Intellectual Property and Patents",
+            "score": 0.9976000189781189,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1405",
+                "display_name": "Management of Technology and Innovation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/14",
+                "display_name": "Business, Management and Accounting"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "For the Win: How Game Thinking Can Revolutionize Your Business",
+        "publication_date": "2012-10-30",
+        "primary_topic": {
+            "id": "https://openalex.org/T10731",
+            "display_name": "Educational Games and Gamification",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3204",
+                "display_name": "Developmental and Educational Psychology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/32",
+                "display_name": "Psychology"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Effective Teacher Professional Development. Research Brief.",
+        "publication_date": "2017-05-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10008",
+            "display_name": "Teacher Education and Leadership Studies",
+            "score": 0.989300012588501,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3304",
+                "display_name": "Education"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Protecting Their Intellectual Assets: Appropriability Conditions and Why U.S. Manufacturing Firms Patent (or Not)",
+        "publication_date": "2000-02-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10856",
+            "display_name": "Intellectual Property and Patents",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1405",
+                "display_name": "Management of Technology and Innovation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/14",
+                "display_name": "Business, Management and Accounting"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Dynamic Effects of Aggregate Demand and Supply Disturbances",
+        "publication_date": "1988-10-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10007",
+            "display_name": "Monetary Policy and Economic Impact",
+            "score": 0.9740999937057495,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Institutions as the Fundamental Cause of Long-Run Growth",
+        "publication_date": "2004-05-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12312",
+            "display_name": "Culture, Economy, and Development Studies",
+            "score": 0.9429000020027161,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3303",
+                "display_name": "Development"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Technological Opportunity and Spillovers of R&D: Evidence from Firms' Patents, Profits and Market Value",
+        "publication_date": "1986-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12851",
+            "display_name": "Firm Innovation and Growth",
+            "score": 0.6118000149726868,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Top Value Added Chemicals from Biomass: Volume I -- Results of Screening for Potential Candidates from Sugars and Synthesis Gas",
+        "publication_date": "2004-08-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11009",
+            "display_name": "Catalysis for Biomass Conversion",
+            "score": 0.9940999746322632,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1503",
+                "display_name": "Catalysis"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/15",
+                "display_name": "Chemical Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Counting and Multidimensional Poverty Measurement",
+        "publication_date": "2007-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10446",
+            "display_name": "Income, Poverty, and Inequality",
+            "score": 0.6259999871253967,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3312",
+                "display_name": "Sociology and Political Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Mobility Support in IPv6",
+        "publication_date": "2004-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10651",
+            "display_name": "IPv6, Mobility, Handover, Networks, Security",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2208",
+                "display_name": "Electrical and Electronic Engineering"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The hydraulic geometry of stream channels and some physiographic implications",
+        "publication_date": "1953-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10577",
+            "display_name": "Hydrology and Sediment Transport Processes",
+            "score": 0.9506999850273132,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1904",
+                "display_name": "Earth-Surface Processes"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Guidelines for evaluating and expressing the uncertainty of NIST measurement results",
+        "publication_date": "1994-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T11890",
+            "display_name": "Scientific Measurement and Uncertainty Evaluation",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3105",
+                "display_name": "Instrumentation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/31",
+                "display_name": "Physics and Astronomy"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Handbook on Constructing Composite Indicators: Methodology and User Guide",
+        "publication_date": "2005-08-09",
+        "primary_topic": {
+            "id": "https://openalex.org/T14440",
+            "display_name": "Quality of Life Measurement",
+            "score": 0.986299991607666,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3312",
+                "display_name": "Sociology and Political Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+        "publication_date": "2023-01-26",
+        "primary_topic": {
+            "id": "https://openalex.org/T10883",
+            "display_name": "Ethics and Social Impacts of AI",
+            "score": 0.9984999895095825,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Thermodynamic properties of minerals and related substances at 298.15 K and 1 bar (105 pascals) pressure and at higher temperatures",
+        "publication_date": "1978-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12852",
+            "display_name": "Chemical Thermodynamics and Molecular Structure",
+            "score": 0.9556000232696533,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1605",
+                "display_name": "Organic Chemistry"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/16",
+                "display_name": "Chemistry"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Key words for use in RFCs to Indicate Requirement Levels",
+        "publication_date": "1997-03-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10430",
+            "display_name": "Software Engineering Techniques and Practices",
+            "score": 0.4350999891757965,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1710",
+                "display_name": "Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A Conceptual Framework for Action on the Social Determinants of Health",
+        "publication_date": "2010-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T13633",
+            "display_name": "Public Health and Social Inequalities",
+            "score": 0.8740000128746033,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3306",
+                "display_name": "Health"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/33",
+                "display_name": "Social Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Formulas for Bed-Load transport",
+        "publication_date": "1948-06-07",
+        "primary_topic": {
+            "id": "https://openalex.org/T10577",
+            "display_name": "Hydrology and Sediment Transport Processes",
+            "score": 0.9868000149726868,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1904",
+                "display_name": "Earth-Surface Processes"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Edible insects: future prospects for food and feed security",
+        "publication_date": "2013-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12336",
+            "display_name": "Insect Utilization and Effects",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1109",
+                "display_name": "Insect Science"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/11",
+                "display_name": "Agricultural and Biological Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/1",
+                "display_name": "Life Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Integrated Services in the Internet Architecture: an Overview",
+        "publication_date": "1994-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10138",
+            "display_name": "Network Traffic and Congestion Control",
+            "score": 0.9932000041007996,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Damage identification and health monitoring of structural and mechanical systems from changes in their vibration characteristics: A literature review",
+        "publication_date": "1996-05-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10534",
+            "display_name": "Structural Health Monitoring Techniques",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2205",
+                "display_name": "Civil and Structural Engineering"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "IPCC, 2023: Climate Change 2023: Synthesis Report, Summary for Policymakers. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee and J. Romero (eds.)]. IPCC, Geneva, Switzerland.",
+        "publication_date": "2023-07-25",
+        "primary_topic": {
+            "id": "https://openalex.org/T13530",
+            "display_name": "Climate Change and Environmental Impact",
+            "score": 0.8076000213623047,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Constrained Application Protocol (CoAP)",
+        "publication_date": "2014-06-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12079",
+            "display_name": "IoT Networks and Protocols",
+            "score": 0.9955999851226807,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2208",
+                "display_name": "Electrical and Electronic Engineering"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/22",
+                "display_name": "Engineering"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "LSST Science Book, Version 2.0",
+        "publication_date": "2009-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T12917",
+            "display_name": "Astronomy and Astrophysical Research",
+            "score": 0.5557000041007996,
+            "subfield": {
+                "id": "https://openalex.org/subfields/3105",
+                "display_name": "Instrumentation"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/31",
+                "display_name": "Physics and Astronomy"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The MD5 Message-Digest Algorithm",
+        "publication_date": "1992-04-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10951",
+            "display_name": "Cryptographic Implementations and Security",
+            "score": 0.9746000170707703,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1702",
+                "display_name": "Artificial Intelligence"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "A mathematical model for predicting fire spread in wildland fuels",
+        "publication_date": "1972-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10555",
+            "display_name": "Fire effects on ecosystems",
+            "score": 0.9843999743461609,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2306",
+                "display_name": "Global and Planetary Change"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/23",
+                "display_name": "Environmental Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "RPL: IPv6 Routing Protocol for Low-Power and Lossy Networks",
+        "publication_date": "2012-03-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10080",
+            "display_name": "Energy Efficient Wireless Sensor Networks",
+            "score": 0.7207000255584717,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "On Model Selection Consistency of Lasso",
+        "publication_date": "2006-12-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10136",
+            "display_name": "Statistical Methods and Inference",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2613",
+                "display_name": "Statistics and Probability"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/26",
+                "display_name": "Mathematics"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Compilation of stable isotope fractionation factors of geochemical interest",
+        "publication_date": "1977-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10001",
+            "display_name": "Geological and Geochemical Analysis",
+            "score": 0.7875999808311462,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1906",
+                "display_name": "Geochemistry and Petrology"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/19",
+                "display_name": "Earth and Planetary Sciences"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The New Industrial Engineering: Information Technology and Business Process Redesign",
+        "publication_date": "1990-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10703",
+            "display_name": "Business Process Modeling and Analysis",
+            "score": 0.8320000171661377,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1404",
+                "display_name": "Management Information Systems"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/14",
+                "display_name": "Business, Management and Accounting"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Investor Diversification and International Equity Markets",
+        "publication_date": "1991-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10047",
+            "display_name": "Financial Markets and Investment Strategies",
+            "score": 0.9146000146865845,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2003",
+                "display_name": "Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Multiprotocol Label Switching Architecture",
+        "publication_date": "2001-01-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10138",
+            "display_name": "Network Traffic and Congestion Control",
+            "score": 0.9437999725341797,
+            "subfield": {
+                "id": "https://openalex.org/subfields/1705",
+                "display_name": "Computer Networks and Communications"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/17",
+                "display_name": "Computer Science"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/3",
+                "display_name": "Physical Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "Rank-Order Tournaments as Optimum Labor Contracts",
+        "publication_date": "1979-11-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10208",
+            "display_name": "Labor market dynamics and wage inequality",
+            "score": 0.43700000643730164,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2002",
+                "display_name": "Economics and Econometrics"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    },
+    {
+        "display_name": "The Impact of Trade on Intra-Industry Reallocations and Aggregate Industry Productivity",
+        "publication_date": "2002-04-01",
+        "primary_topic": {
+            "id": "https://openalex.org/T10128",
+            "display_name": "Global trade and economics",
+            "score": 1.0,
+            "subfield": {
+                "id": "https://openalex.org/subfields/2000",
+                "display_name": "General Economics, Econometrics and Finance"
+            },
+            "field": {
+                "id": "https://openalex.org/fields/20",
+                "display_name": "Economics, Econometrics and Finance"
+            },
+            "domain": {
+                "id": "https://openalex.org/domains/2",
+                "display_name": "Social Sciences"
+            }
+        }
+    }
+]
