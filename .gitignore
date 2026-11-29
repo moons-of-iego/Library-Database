@@ -17,3 +17,6 @@ settings.json
 
 # secret configuration file
 .env 
+
+# data
+data/

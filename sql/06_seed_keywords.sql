@@ -1,0 +1,2 @@
+INSERT IGNORE INTO KEYWORDS(keyword)
+VALUES(%(keyword)s);
