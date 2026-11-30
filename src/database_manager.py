@@ -183,3 +183,36 @@ class DatabaseManager:
         except Exception as e:
             logger.error(e)
             raise e
+
+    @classmethod
+    def reset_database(cls):
+        tables = [
+            "PROPOSITION",
+            "ISSUES",
+            "COPIES",
+            "IS_INTERESTED_BY",
+            "GIVES_ACCESS",
+            "INDICES",
+            "CATEGORIZES",
+            "WRITES",
+            "CONTRIBUTES_TO",
+            "REGULAR_BOOKS",
+            "PERIODICS",
+            "ECL_THESIS",
+            "SCIENTIFIC_REPORT",
+            "PUBLICATION",
+            "AUTHORS",
+            "PUBLISHER",
+            "KEYWORDS",
+            "CATEGORIES",
+            "USERS",
+            "CURRENCY",
+            "LAB",
+        ]
+        script = "SET FOREIGN_KEY_CHECKS = 0;\n"
+        for table in tables:
+            script += f"DELETE FROM {table};\n"
+            script += f"ALTER TABLE {table} AUTO_INCREMENT = 1;\n"
+        script += "SET FOREIGN_KEY_CHECKS = 1;\n"
+
+        cls.executescript_transaction(script)

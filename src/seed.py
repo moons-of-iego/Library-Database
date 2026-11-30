@@ -287,7 +287,8 @@ class DatabaseSeeder:
             if filepath.exists():
                 data = self._load_json(filepath)
                 for item in data:
-                    unique_publishers.add(item["publisher"])
+                    if item.get("publisher") and item["publisher"].strip():
+                        unique_publishers.add(item["publisher"].strip())
 
         params = [{"name": name} for name in unique_publishers]
         self._seed_table("sql/05_seed_publishers.sql", params)
@@ -340,7 +341,13 @@ class DatabaseSeeder:
         q_indexes = self._load_sql_query("sql/10_insert_indexes.sql")
 
         for book in books:
-            publisher_id = int(self.publishers_map[book["publisher"].strip()])
+            raw_pub = book.get("publisher")
+            clean_pub = raw_pub.strip() if raw_pub else None
+            publisher_id = (
+                int(self.publishers_map[clean_pub])
+                if clean_pub in self.publishers_map
+                else None
+            )
 
             # 1. Insertion dans PUBLICATION -> récupère directement publication_id
             publication_id = DatabaseManager.execute_transaction(
@@ -381,12 +388,135 @@ class DatabaseSeeder:
             # 4. Insertion dans INDEXES (mots-clés / sujets)
             if book.get("subjects"):
                 indexes_params = [
-                    {"publication_id": publication_id, "keyword": kw}
+                    {"publication_id": publication_id, "keyword": kw.strip().lower()}
                     for kw in set(book["subjects"])
                 ]
                 DatabaseManager.executemany_transactions(q_indexes, indexes_params)
 
         print(f"Successfully inserted {len(books)} regular books.")
+
+    def seed_periodics(self):
+        if not getattr(self, "publishers_map") or not getattr(self, "authors_map"):
+            self.load_reference_maps()
+
+        q_pub = self._load_sql_query("sql/07_insert_publication.sql")
+        q_per = self._load_sql_query("sql/11_insert_periodics.sql")
+
+        books = self._load_json(config.json_periodics)
+        for book in books:
+            raw_pub = book.get("publisher")
+            clean_pub = raw_pub.strip() if raw_pub else None
+            publisher_id = (
+                int(self.publishers_map[clean_pub])
+                if clean_pub in self.publishers_map
+                else None
+            )
+
+            publication_id = DatabaseManager.execute_transaction(
+                query=q_pub,
+                params={
+                    "title": book["title"],
+                    "year_of_publication": book["year_of_publication"],
+                },
+                return_last_id=True,
+            )
+
+            DatabaseManager.execute_transaction(
+                query=q_per,
+                params={
+                    "publication_id": publication_id,
+                    "edition": book["edition"],
+                    "volume_nb": book["volume_nb"],
+                    "review": book["review"],
+                    "publisher_id": publisher_id,
+                },
+            )
+
+        print(f"Succesfully inserted {len(books)} periodics.")
+
+    def seed_scientific_reports(self):
+        if not getattr(self, "publishers_map") or not getattr(self, "authors_map"):
+            self.load_reference_maps()
+
+        q_pub = self._load_sql_query("sql/07_insert_publication.sql")
+        q_rep = self._load_sql_query("sql/12_insert_scientific_reports.sql")
+        q_contribution = self._load_sql_query("sql/14_insert_contribution.sql")
+
+        reports = self._load_json(config.json_scientific_reports)
+        for report in reports:
+            publication_id = DatabaseManager.execute_transaction(
+                query=q_pub,
+                params={
+                    "title": report["title"],
+                    "year_of_publication": report["year_of_publication"],
+                },
+                return_last_id=True,
+            )
+
+            DatabaseManager.execute_transaction(
+                query=q_rep,
+                params={
+                    "publication_id": publication_id,
+                    "identification_nb": report["identification_nb"],
+                },
+            )
+
+            contribution_params = []
+            for author in report["authors"]:
+                parts = author.strip().rsplit(" ", 1)
+                first_name = parts[0] if len(parts) == 2 else ""
+                last_name = parts[-1]
+                author_id = self.authors_map[(first_name, last_name)]
+                contribution_params.append(
+                    {
+                        "publication_id": publication_id,
+                        "author_id": author_id,
+                    }
+                )
+            DatabaseManager.executemany_transactions(
+                q_contribution, contribution_params
+            )
+
+        print(f"Succesfully inserted {len(reports)} scientific reports.")
+
+    def seed_thesis(self):
+        if not getattr(self, "publishers_map") or not getattr(self, "authors_map"):
+            self.load_reference_maps()
+
+        q_pub = self._load_sql_query("sql/07_insert_publication.sql")
+        q_thesis = self._load_sql_query("sql/13_insert_thesis.sql")
+
+        thesis = self._load_json(config.json_thesis)
+        for these in thesis:
+            publication_id = DatabaseManager.execute_transaction(
+                query=q_pub,
+                params={
+                    "title": these["title"][0],
+                    "year_of_publication": these["year_of_publication"],
+                },
+                return_last_id=True,
+            )
+
+            parts = these["author"].strip().rsplit(" ", 1)
+            first_name = parts[0] if len(parts) == 2 else ""
+            last_name = parts[-1]
+            author_id = self.authors_map[(first_name, last_name)]
+            DatabaseManager.execute_transaction(
+                query=q_thesis,
+                params={
+                    "publication_id": publication_id,
+                    "identification_nb": these["identification_nb"],
+                    "author_id": author_id,
+                },
+            )
+
+        print(f"Succesfully inserted {len(thesis)} thesis.")
+
+    def seed_users(self, n_users: int = 100):
+        faker = FakeDataBuilder()
+        users = faker.generate_users(n_users)
+        self._seed_table("sql/15_seed_users.sql", users)
+        print("Succesfully inserted users data.")
 
 
 if __name__ == "__main__":
