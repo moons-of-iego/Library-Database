@@ -1,0 +1,2 @@
+INSERT INTO PUBLISHER(name)
+VALUES (%(name)s);
