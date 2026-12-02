@@ -1,0 +1,2 @@
+INSERT INTO ISSUES(issue_date, return_date, effective_return_date, publication_id, lab_id, mail_address)
+VALUES(%(issue_date)s, %(return_date)s, %(effective_return_date)s, %(publication_id)s, %(lab_id)s, %(mail_address)s);
