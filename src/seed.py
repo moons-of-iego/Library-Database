@@ -4,6 +4,7 @@ from pathlib import Path
 import json
 from faker import Faker
 import random
+from datetime import date, timedelta
 from src.database_manager import DatabaseManager
 from src.config import *
 
@@ -34,6 +35,24 @@ EDITIONS = [
     "Special Issue",
     "Annual Edition",
 ]
+
+BOOK_SHOPS = [
+    "Decitre",
+    "Gibert Joseph",
+    "Fnac",
+    "Librairie Passages",
+    "Amazon",
+    "Blackwell's",
+    "Waterstones",
+]
+
+# Availability status of a copy (cf. sujet : on rack, issued to, lost, to be bought)
+STATUS_ON_RACK = "ON_RACK"
+STATUS_ISSUED = "ISSUED"
+STATUS_LOST = "LOST"
+STATUS_TO_BE_BOUGHT = "TO_BE_BOUGHT"
+
+LOAN_DURATION_DAYS = 21
 
 
 # Get Regular books
@@ -227,6 +246,8 @@ class DatabaseSeeder:
     def __init__(self):
         self.publishers_map = None
         self.authors_map = None
+        self.access_map = None
+        self.copies = None
 
     @staticmethod
     def _load_sql_query(path: Path | str) -> str:
@@ -519,6 +540,241 @@ class DatabaseSeeder:
         users = faker.generate_users(n_users)
         self._seed_table("sql/15_seed_users.sql", users)
         print("Succesfully inserted users data.")
+
+    def load_access_map(self):
+        """Build {lab_id: [mail_address, ...]} from GIVES_ACCESS."""
+        df_access = DatabaseManager.execute_transaction(
+            "SELECT lab_id, mail_address FROM GIVES_ACCESS;", verbose=True
+        )
+        self.access_map = {}
+        for _, row in df_access.iterrows():
+            self.access_map.setdefault(int(row["lab_id"]), []).append(
+                row["mail_address"]
+            )
+
+    def load_copies(self):
+        df_copies = DatabaseManager.execute_transaction(
+            "SELECT publication_id, lab_id, status FROM COPIES;", verbose=True
+        )
+        self.copies = [
+            {
+                "publication_id": int(row["publication_id"]),
+                "lab_id": int(row["lab_id"]),
+                "status": row["status"],
+            }
+            for _, row in df_copies.iterrows()
+        ]
+
+    def seed_gives_access(self, min_labs: int = 1, max_labs: int = 3):
+        """Each user is authorized by 1 to 3 labs."""
+        df_users = DatabaseManager.execute_transaction(
+            "SELECT mail_address FROM USERS;", verbose=True
+        )
+        df_labs = DatabaseManager.execute_transaction(
+            "SELECT lab_id FROM LAB;", verbose=True
+        )
+        lab_ids = [int(lab_id) for lab_id in df_labs["lab_id"]]
+
+        params = []
+        self.access_map = {}
+        for mail_address in df_users["mail_address"]:
+            nb_labs = random.randint(min_labs, min(max_labs, len(lab_ids)))
+            for lab_id in random.sample(lab_ids, nb_labs):
+                params.append({"lab_id": lab_id, "mail_address": mail_address})
+                self.access_map.setdefault(lab_id, []).append(mail_address)
+
+        self._seed_table("sql/16_insert_gives_access.sql", params)
+        print("Succesfully inserted gives_access data.")
+
+    def seed_is_interested_by(self, min_keywords: int = 2, max_keywords: int = 5):
+        """Each user is interested by 2 to 5 keywords."""
+        df_users = DatabaseManager.execute_transaction(
+            "SELECT mail_address FROM USERS;", verbose=True
+        )
+        df_keywords = DatabaseManager.execute_transaction(
+            "SELECT keyword FROM KEYWORDS;", verbose=True
+        )
+        keywords = list(df_keywords["keyword"])
+
+        params = []
+        for mail_address in df_users["mail_address"]:
+            nb_keywords = random.randint(min_keywords, min(max_keywords, len(keywords)))
+            for keyword in random.sample(keywords, nb_keywords):
+                params.append({"keyword": keyword, "mail_address": mail_address})
+
+        self._seed_table("sql/17_insert_is_interested_by.sql", params)
+        print("Succesfully inserted is_interested_by data.")
+
+    def seed_copies(
+        self,
+        copy_rate: float = 0.25,
+        to_be_bought_rate: float = 0.05,
+        issued_rate: float = 0.15,
+        lost_rate: float = 0.05,
+    ):
+        """
+        Each publication has one copy in an owner lab, plus a copy in each other
+        lab with probability copy_rate (only one copy per lab, cf. sujet).
+        Book shop / price / currency only for regular books and periodics.
+        """
+        if not self.access_map:
+            self.load_access_map()
+
+        df_labs = DatabaseManager.execute_transaction(
+            "SELECT lab_id FROM LAB;", verbose=True
+        )
+        lab_ids = [int(lab_id) for lab_id in df_labs["lab_id"]]
+        currency_codes = [currency["currency_code"] for currency in CURRENCIES]
+
+        df_pubs = DatabaseManager.execute_transaction(
+            """
+            SELECT p.publication_id,
+                   (rb.publication_id IS NOT NULL OR pe.publication_id IS NOT NULL) AS is_bought
+            FROM PUBLICATION p
+            LEFT JOIN REGULAR_BOOKS rb ON rb.publication_id = p.publication_id
+            LEFT JOIN PERIODICS pe ON pe.publication_id = p.publication_id;
+            """,
+            verbose=True,
+        )
+
+        copies = []
+        for _, pub in df_pubs.iterrows():
+            publication_id = int(pub["publication_id"])
+            is_bought = bool(pub["is_bought"])
+
+            owner_lab = random.choice(lab_ids)
+            labs = [owner_lab] + [
+                lab_id
+                for lab_id in lab_ids
+                if lab_id != owner_lab and random.random() < copy_rate
+            ]
+
+            for lab_id in labs:
+                # A copy can only be issued if a user has access to its lab
+                can_be_issued = bool(self.access_map.get(lab_id))
+                draw = random.random()
+                if draw < to_be_bought_rate:
+                    status = STATUS_TO_BE_BOUGHT
+                elif draw < to_be_bought_rate + issued_rate and can_be_issued:
+                    status = STATUS_ISSUED
+                elif draw < to_be_bought_rate + issued_rate + lost_rate:
+                    status = STATUS_LOST
+                else:
+                    status = STATUS_ON_RACK
+
+                copies.append(
+                    {
+                        "publication_id": publication_id,
+                        "lab_id": lab_id,
+                        "status": status,
+                        "book_shop": random.choice(BOOK_SHOPS) if is_bought else None,
+                        "price": round(random.uniform(15, 120), 2) if is_bought else None,
+                        "currency_code": random.choice(currency_codes) if is_bought else None,
+                    }
+                )
+
+        # Forced case for query 5: one publication owned by >= 2 labs
+        # whose copies are ALL currently issued.
+        copies_by_pub = {}
+        for copy in copies:
+            copies_by_pub.setdefault(copy["publication_id"], []).append(copy)
+        for pub_copies in copies_by_pub.values():
+            if len(pub_copies) >= 2 and all(
+                self.access_map.get(copy["lab_id"])
+                and copy["status"] != STATUS_TO_BE_BOUGHT
+                for copy in pub_copies
+            ):
+                for copy in pub_copies:
+                    copy["status"] = STATUS_ISSUED
+                break
+
+        self.copies = copies
+        self._seed_table("sql/18_insert_copies.sql", copies)
+        print(f"Succesfully inserted {len(copies)} copies.")
+
+    def seed_issues(self, max_past_issues: int = 3):
+        """
+        Past issues (returned) for every copy already bought, plus one current
+        issue (effective_return_date = NULL) for every ISSUED copy.
+        A user only borrows copies from labs that give him access.
+        """
+        if not self.access_map:
+            self.load_access_map()
+        if not self.copies:
+            self.load_copies()
+
+        today = date.today()
+        params = []
+
+        for copy in self.copies:
+            borrowers = self.access_map.get(copy["lab_id"], [])
+            if not borrowers or copy["status"] == STATUS_TO_BE_BOUGHT:
+                continue
+
+            # 1. Past issues, chronological and non overlapping, ended > 40 days ago
+            last_date = today - timedelta(days=365)
+            for _ in range(random.randint(0, max_past_issues)):
+                issue_date = last_date + timedelta(days=random.randint(1, 60))
+                effective_return_date = issue_date + timedelta(
+                    days=random.randint(3, 30)
+                )
+                if effective_return_date >= today - timedelta(days=40):
+                    break
+                params.append(
+                    {
+                        "issue_date": issue_date,
+                        "return_date": issue_date + timedelta(days=LOAN_DURATION_DAYS),
+                        "effective_return_date": effective_return_date,
+                        "publication_id": copy["publication_id"],
+                        "lab_id": copy["lab_id"],
+                        "mail_address": random.choice(borrowers),
+                    }
+                )
+                last_date = effective_return_date
+
+            # 2. Current issue (some are late: issued up to 35 days ago)
+            if copy["status"] == STATUS_ISSUED:
+                issue_date = today - timedelta(days=random.randint(0, 35))
+                params.append(
+                    {
+                        "issue_date": issue_date,
+                        "return_date": issue_date + timedelta(days=LOAN_DURATION_DAYS),
+                        "effective_return_date": None,
+                        "publication_id": copy["publication_id"],
+                        "lab_id": copy["lab_id"],
+                        "mail_address": random.choice(borrowers),
+                    }
+                )
+
+        self._seed_table("sql/19_insert_issues.sql", params)
+        print(f"Succesfully inserted {len(params)} issues.")
+
+    def seed_propositions(self):
+        """Each TO_BE_BOUGHT copy has been proposed by a user of its lab."""
+        if not self.access_map:
+            self.load_access_map()
+        if not self.copies:
+            self.load_copies()
+
+        today = date.today()
+        all_users = [mail for mails in self.access_map.values() for mail in mails]
+
+        params = []
+        for copy in self.copies:
+            if copy["status"] != STATUS_TO_BE_BOUGHT:
+                continue
+            proposers = self.access_map.get(copy["lab_id"]) or all_users
+            params.append(
+                {
+                    "proposition_date": today - timedelta(days=random.randint(1, 90)),
+                    "publication_id": copy["publication_id"],
+                    "lab_id": copy["lab_id"],
+                    "mail_address": random.choice(proposers),
+                }
+            )
+
+        self._seed_table("sql/20_insert_proposition.sql", params)
+        print(f"Succesfully inserted {len(params)} propositions.")
 
 
 if __name__ == "__main__":

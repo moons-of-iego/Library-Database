@@ -77,3 +77,8 @@ if __name__ == "__main__":
     seeder.seed_scientific_reports()
     seeder.seed_thesis()
     seeder.seed_users()
+    seeder.seed_gives_access()
+    seeder.seed_is_interested_by()
+    seeder.seed_copies()
+    seeder.seed_issues()
+    seeder.seed_propositions()
