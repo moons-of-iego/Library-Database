@@ -93,7 +93,7 @@ CREATE TABLE IF NOT EXISTS INDICES (
     FOREIGN KEY (publication_id) REFERENCES PUBLICATION(publication_id) ON DELETE CASCADE
 );
 
-CREATE TABLE WRITES (
+CREATE TABLE IF NOT EXISTS WRITES (
     publication_id INT,
     author_id INT,
     PRIMARY KEY (publication_id, author_id),
@@ -101,7 +101,7 @@ CREATE TABLE WRITES (
     FOREIGN KEY (author_id) REFERENCES AUTHORS(author_id) ON DELETE CASCADE
 );
 
-CREATE TABLE CONTRIBUTES_TO (
+CREATE TABLE IF NOT EXISTS CONTRIBUTES_TO (
     publication_id INT,
     author_id INT,
     PRIMARY KEY (publication_id, author_id),
