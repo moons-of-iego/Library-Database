@@ -63,6 +63,8 @@ class DataGetter:
             data = data[key]
 
         with json_filepath.open("w", encoding="utf-8") as f:
+            if not json_filepath.exists():
+                json_filepath.mkdir(parents=True, exist_ok=True)
             json.dump(data, f, indent=4, ensure_ascii=False)
 
         print(f"Dumped data from {url} on {json_filepath}.")

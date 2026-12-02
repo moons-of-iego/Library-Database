@@ -24,3 +24,10 @@ json_regular_books = CODE_ROOT / "data" / "regular_books.json"
 json_periodics = CODE_ROOT / "data" / "periodics.json"
 json_scientific_reports = CODE_ROOT / "data" / "scientific_reports.json"
 json_thesis = CODE_ROOT / "data" / "thesis.json"
+
+
+def _load_sql_query(path: Path | str) -> str:
+    if isinstance(path, str):
+        path = CODE_ROOT / path
+    with path.open("r", encoding="utf-8") as f:
+        return f.read()
