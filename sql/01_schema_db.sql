@@ -1,3 +1,5 @@
+CREATE DATABASE IF NOT EXISTS library_project_mod
+    DEFAULT CHARACTER SET utf8mb4;
 USE library_project_mod;
 
 CREATE TABLE IF NOT EXISTS AUTHORS (

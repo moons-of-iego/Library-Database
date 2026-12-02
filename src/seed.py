@@ -44,7 +44,12 @@ class DataGetter:
         pass
 
     def get_api_data(
-        self, url: str, params: dict, entry: str | list[str], json_filepath: Path
+        self,
+        url: str,
+        params: dict,
+        entry: str | list[str],
+        json_filepath: Path,
+        force_reload: bool = False,
     ):
         """Get data from an API an dump it on a JSON file.
 
@@ -53,21 +58,29 @@ class DataGetter:
             params (dict): the params to feed the request with
             entry (str): the API response entry to dump
             json_filepath (str): the filepath to the JSON dump file.
+            force_reload (bool): the option to force a new API request when data already exists. Default to False.
         """
+
+        if json_filepath.exists() and not force_reload:
+            print(
+                "Data already fetched. Set force_reload to True to force a new API request."
+            )
+            return False
+
         resp = requests.get(url, params=params, timeout=15)
         resp.raise_for_status()
-        data = requests.get(url, params=params, timeout=15).json()
+        data = resp.json()
 
         keys = [entry] if isinstance(entry, str) else entry
         for key in keys:
             data = data[key]
 
+        json_filepath.parent.mkdir(parents=True, exist_ok=True)
         with json_filepath.open("w", encoding="utf-8") as f:
-            if not json_filepath.exists():
-                json_filepath.mkdir(parents=True, exist_ok=True)
             json.dump(data, f, indent=4, ensure_ascii=False)
 
         print(f"Dumped data from {url} on {json_filepath}.")
+        return True
 
     def clean_regular_books(self, json_filepath: Path):
         clean_regular_books = []
@@ -519,6 +532,85 @@ class DatabaseSeeder:
         users = faker.generate_users(n_users)
         self._seed_table("sql/15_seed_users.sql", users)
         print("Succesfully inserted users data.")
+
+
+def make_api_requests(force_reload: bool = False):
+    """Make API requests to fetch publications data"""
+    getter = DataGetter()
+    if getter.get_api_data(
+        url="https://api.archives-ouvertes.fr/search",
+        params={
+            "q": "docType_s:THESE",
+            "wt": "json",
+            "rows": 100,
+            "fl": "title_s,authFirstName_s,authLastName_s,producedDateY_i,halId_s,nntId_s,keyword_s",
+        },
+        entry=["response", "docs"],
+        json_filepath=config.json_thesis,
+        force_reload=force_reload,
+    ):
+        getter.clean_thesis(config.json_thesis)
+
+    if getter.get_api_data(
+        url="https://openlibrary.org/search.json",
+        params={
+            "q": "science",
+            "limit": 100,
+            "fields": "title,author_name,first_publish_year,isbn,publisher,subject",
+        },
+        entry="docs",
+        json_filepath=config.json_regular_books,
+        force_reload=force_reload,
+    ):
+        getter.clean_regular_books(config.json_regular_books)
+
+    if getter.get_api_data(
+        url="https://api.openalex.org/sources",
+        params={
+            "filter": "type:journal",
+            "per-page": 100,
+            "select": "display_name,host_organization_name,first_publication_year,last_publication_year,topics",
+            "api_key": config.OPENALEX_API_KEY,
+        },
+        entry="results",
+        json_filepath=config.json_periodics,
+        force_reload=force_reload,
+    ):
+        getter.clean_periodics(config.json_periodics)
+
+    if getter.get_api_data(
+        url="https://api.openalex.org/works",
+        params={
+            "filter": "type:report,authors_count:>0",
+            "per-page": 100,
+            "select": "id,doi,authorships,display_name,publication_date,primary_topic",
+        },
+        entry="results",
+        json_filepath=config.json_scientific_reports,
+        force_reload=force_reload,
+    ):
+        getter.clean_scientific_reports(config.json_scientific_reports)
+
+
+def seed_database(force_reload: bool = False):
+    """Insert all data on the database."""
+    if not force_reload:
+        print("Data not updated. Set force_reload to True to update database.")
+        return
+    DatabaseManager.reset_database()
+    print("Inserting data ...")
+    seeder = DatabaseSeeder()
+
+    seeder.seed_labs()
+    seeder.seed_currencies()
+    seeder.seed_publishers()
+    seeder.seed_keywords()
+    seeder.seed_authors()
+    seeder.seed_regular_books()
+    seeder.seed_periodics()
+    seeder.seed_scientific_reports()
+    seeder.seed_thesis()
+    seeder.seed_users()
 
 
 if __name__ == "__main__":
