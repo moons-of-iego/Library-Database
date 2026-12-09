@@ -365,6 +365,21 @@ class DatabaseSeeder:
         self._seed_table("sql/06_seed_keywords.sql", params)
         print("Succesfully inserted keywords data.")
 
+    def seed_categories(self):
+        subjects = set()
+
+        if config.json_regular_books.exists():
+            data = self._load_json(config.json_regular_books)
+            for item in data:
+                for subject in item.get("subjects")[:4] or []:
+                    if subject:
+                        clean_subject = subject.strip().lower()
+                        subjects.add(clean_subject)
+
+        params = [{"category": subject} for subject in subjects]
+        self._seed_table("sql/06b_seed_categories.sql", params)
+        print("Succesfully inserted categories data.")
+
     def seed_regular_books(self):
         if not getattr(self, "publishers_map") or not getattr(self, "authors_map"):
             self.load_reference_maps()
@@ -375,6 +390,7 @@ class DatabaseSeeder:
         q_book = self._load_sql_query("sql/08_insert_regular_book.sql")
         q_writes = self._load_sql_query("sql/09_insert_writes.sql")
         q_indexes = self._load_sql_query("sql/10_insert_indexes.sql")
+        q_categorizes = self._load_sql_query("sql/10b_insert_categorizes.sql")
 
         for book in books:
             raw_pub = book.get("publisher")
@@ -428,6 +444,14 @@ class DatabaseSeeder:
                     for kw in set(book["subjects"])
                 ]
                 DatabaseManager.executemany_transactions(q_indexes, indexes_params)
+
+            # 5. Insertion dans CATEGORIZES (catégories)
+            if book.get("subjects"):
+                cate_params = [
+                    {"publication_id": publication_id, "category": kw.strip().lower()}
+                    for kw in set(book["subjects"][:4])
+                ]
+                DatabaseManager.executemany_transactions(q_categorizes, cate_params)
 
         print(f"Successfully inserted {len(books)} regular books.")
 
@@ -681,8 +705,12 @@ class DatabaseSeeder:
                         "lab_id": lab_id,
                         "status": status,
                         "book_shop": random.choice(BOOK_SHOPS) if is_bought else None,
-                        "price": round(random.uniform(15, 120), 2) if is_bought else None,
-                        "currency_code": random.choice(currency_codes) if is_bought else None,
+                        "price": (
+                            round(random.uniform(15, 120), 2) if is_bought else None
+                        ),
+                        "currency_code": (
+                            random.choice(currency_codes) if is_bought else None
+                        ),
                     }
                 )
 
@@ -851,7 +879,7 @@ def make_api_requests(force_reload: bool = False):
 def seed_database(force_reload: bool = False):
     """Insert all data on the database."""
     if not force_reload:
-        print("Data not updated. Set force_reload to True to update database.")
+        print("Data not updated. Set force_reload to True to update database content.")
         return
     DatabaseManager.reset_database()
     print("Inserting data ...")
@@ -861,6 +889,7 @@ def seed_database(force_reload: bool = False):
     seeder.seed_currencies()
     seeder.seed_publishers()
     seeder.seed_keywords()
+    seeder.seed_categories()
     seeder.seed_authors()
     seeder.seed_regular_books()
     seeder.seed_periodics()

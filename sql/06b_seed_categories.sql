@@ -1,0 +1,2 @@
+INSERT IGNORE INTO CATEGORIES(category)
+VALUES(%(category)s);
