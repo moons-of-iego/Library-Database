@@ -17,3 +17,4 @@ def database_initialisation(
 
 if __name__ == "__main__":
     database_initialisation(force_reload_data=True)
+    DatabaseManager.update_database_scheme(Path("sql/01b_views.sql"))

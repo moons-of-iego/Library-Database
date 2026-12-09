@@ -80,9 +80,9 @@ Si le test passe au vert (`1 passed`), l'environnement est prêt.
   ```
 - **Réinitialiser complètement la base (supprime les données et rejoue `sql/`) :**
   ```bash
-  docker compose down -v
-  docker compose up -d
+  docker compose down -v && docker compose up -d
   ```
+  > Pour mettre à jour la structure de la base de données (= son schéma), on utilisera la commande ci-dessus.
 
 ## Schémas de conceptions
 
@@ -334,3 +334,20 @@ erDiagram
     COPIES ||--o{ PROPOSITION : "concerns_copy"
     USERS ||--o{ PROPOSITION : "proposes"
 ```
+
+## Vues SQL (`sql/01b_views.sql`)
+
+Les vues définies dans `sql/01b_views.sql` servent de couche d'abstraction entre le schéma relationnel et l'interface applicative. Elles simplifient l'interrogation de l'héritage, centralisent les calculs métier et assurent un contrôle d'accès aux données sensibles.
+
+| Vue                          | Rôle principal                                                                                                                                                                          | Contenu exposé                                                                                                                              |
+| :--------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------ |
+| **`V_REGULAR_BOOKS`**        | **Abstraction de l'héritage (Livres)**<br>Reconstitue la fiche complète d'un livre en une seule table.                                                                                  | `publication_id`, `title`, `year_of_publication`, `ISBN`, `edition`, `publisher_id`, `publisher_name`, `authors` (agrégés).                 |
+| **`V_ALL_PUBLICATIONS`**     | **Catalogue unifié**<br>Agrège les 4 sous-types (`Book`, `Periodic`, `Thesis`, `Report`) pour la recherche globale.                                                                     | `publication_id`, `title`, `year_of_publication`, `pub_type`, `reference_id` (ISBN, revue/volume ou n° d'identification).                   |
+| **`V_COPIES_VALUATION`**     | **Suivi financier et inventaire**<br>Calcule automatiquement la valorisation en euros des exemplaires par laboratoire.                                                                  | Infos de la publication, `lab_id`, `lab_name`, `status`, `book_shop`, `original_price`, `currency_code`, `change_rate_to_eur`, `price_eur`. |
+| **`V_ACTIVE_ISSUES`**        | **Suivi des emprunts en cours**<br>Liste les documents non encore restitués (`effective_return_date IS NULL`) et signale les retards.                                                   | `issue_id`, `issue_date`, `return_date`, `is_overdue`, `publication_id`, `title`, `lab_id`, `lab_name`, `mail_address`, `borrower_name`.    |
+| **`V_USER_CATALOGUE`**       | **Contrôle d'accès (Vue lecteur)**<br>Expose la disponibilité du catalogue aux utilisateurs standards tout en masquant les données financières (`price`, `book_shop`, `currency_code`). | `publication_id`, `title`, `year_of_publication`, `pub_type`, `reference_id`, `lab_id`, `lab_name`, `status`.                               |
+| **`V_PROPOSITIONS_SUMMARY`** | **Priorisation des achats**<br>Agrège les propositions d'achat par document et par laboratoire pour l'interface administrateur.                                                         | `publication_id`, `title`, `pub_type`, `lab_id`, `lab_name`, `status`, `nb_propositions`, `last_proposition_date`.                          |
+
+### Mise à jour des vues
+
+Les vues sont créées automatiquement par Docker lors d'une initialisation à neuf. Pour les créer ou les mettre à jour à chaud sans perdre les données existantes (grâce à `CREATE OR REPLACE VIEW`), exécuter `DatabaseManager.update_database_scheme("sql/01b_views.sql")`.
