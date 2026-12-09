@@ -178,7 +178,7 @@ class DatabaseManager:
         try:
             sql_script = config._load_sql_query(path)
             cls.executescript_transaction(sql_script)
-            logger.info("Database succesfully updated.")
+            print("Database succesfully updated.")
 
         except Exception as e:
             logger.error(e)
